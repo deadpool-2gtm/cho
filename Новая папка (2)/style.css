@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(rgb(159, 118, 174), rgb(160, 11, 252));
+    min-height: 100vh; 
+}
+
+header {
+    display: flex;
+    justify-content:space-between;
+    min-height: 10vh;
+    align-items: center;
+    background: linear-gradient(
+        rgba(114, 22, 133, 0.922),
+        rgba(210, 55, 197, 0.922));
+       }
+
+    .logo {
+        margin-left: 5rem;
+        font-size: 1.75rem;
+        color: rgb(255, 255%, 255%);
+    }
+ 
+ header nav {display: flex;}
+
+ header nav a {
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:10vh;
+        padding-inline:2rem;
+        text-decoration:none;
+        color:rgb(140, 161, 180);
+        font-size:1.1rem;
+        transition:background-color .15s ease-out, color .15s ease-out;
+    
+
+    &:hover {
+        background-color: aliceblue;
+        color: rgb(119, 172, 218);
+    }
+    
+ }
+
+ .cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 3rem;
+ }
+
+
+ .cart a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 5vh;
+    padding-inline: 1.5rem;
+    text-decoration: none;
+    height: 100%;
+    color: rgb(215, 158%, 255%);
+    background-color: aliceblue;
+    border-radius: 10rem;
+    transition: background-color .2s ease-out;
+    font-size: 1.1rem;
+    &:hover {
+        background-color: rgb(129, 104, 193);
+    }
+ }
+    .container {
+        width: 95vw;
+        margin: 2rem auto;
+        background-color: rgba(255,255,255,.1);
+        border: 1px none;
+        border-radius: 5rem;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 3rem;
+    }
+

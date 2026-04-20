@@ -1,0 +1,72 @@
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: space-between;
+    row-gap: 3rem;
+}
+
+
+
+.card {
+   width: 40vw;
+   background: linear-gradient(
+    hsl(311, 46%, 68%),
+    hsl(310, 53%, 78%)
+   );
+   padding: 2rem;
+   border-radius:  3rem;
+   cursor: pointer;
+   border: 0px solid hsl(310, 53%, 78%);
+   &:hover {
+    border:1px solid hsl(310, 80%, 21%)
+   }
+
+}
+
+
+.card img { 
+   display: block;
+   width: 200px;
+   height: 200px;
+}
+
+.card-elements  {
+    display: grid;
+    grid-template-rows: repeat(2,1fr);
+    grid-template-columns: 1.7fr .3fr;
+    row-gap: 2rem;
+}
+
+.card-title {
+    grid-column:1;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-price {
+    grid-row: 2;
+    font-size: 2rem;
+    color: rgb(17, 116, 38);
+}
+
+.card-add {
+    grid-column: 2;
+    grid-row: 2;
+    border: none;
+    background-color: rgb(69, 38, 162);
+    border-radius: 3rem;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+
+    &:hover {
+        background-color: rgb(61, 159, 98);
+    }
+}
+
+
+@media (min-with: 950px) {
+    .card {
+        width: 30vh;
+    }
+}
